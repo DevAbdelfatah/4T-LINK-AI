@@ -158,7 +158,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ collapsed, setCollapsed }) => 
               <span>{isRtl ? 'المطور والمبرمج' : 'Creator / Developer'}</span>
             </div>
             <div className="font-semibold text-slate-200 text-xs">
-              {isRtl ? 'عبدالفتاح عبدالحميد (ديبو)' : 'Abdelfatah Abdelhamid (Debo)'}
+              {isRtl ? 'عبدالفتاح عبدالحميد (ديبو)' : 'Abdelfattah Abdelhamed (Debo)'}
             </div>
             <div className="text-[10px] text-slate-400">
               Cybersecurity AI Architect

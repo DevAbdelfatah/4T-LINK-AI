@@ -48,7 +48,7 @@ export const PrintReportModal: React.FC = () => {
                   4T-LINK AI CYBERSECURITY
                 </div>
                 <div className="text-xs text-slate-400 print:text-gray-600">
-                  URL Threat Analysis & Incident Triage Report · by Abdelfatah Abdelhamid (Debo)
+                  URL Threat Analysis & Incident Triage Report · by Abdelfattah Abdelhamed (Debo)
                 </div>
               </div>
               <div className="text-end text-xs font-mono text-slate-400 print:text-gray-600">

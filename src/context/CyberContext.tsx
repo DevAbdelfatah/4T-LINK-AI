@@ -47,7 +47,7 @@ interface CyberContextType {
 
 const CyberContext = createContext<CyberContextType | undefined>(undefined);
 
-// Initial official welcome messages featuring 4T-LINK & Abdelfatah Abdelhamid (Debo)
+// Initial official welcome messages featuring 4T-LINK & Abdelfattah Abdelhamed (Debo)
 const INITIAL_MESSAGES: Record<Language, ChatMessage[]> = {
   ar: [
     {
@@ -73,7 +73,7 @@ const INITIAL_MESSAGES: Record<Language, ChatMessage[]> = {
       id: 'welcome_en',
       role: 'assistant',
       content: `### Welcome to **4T-LINK** 🛡️
-I am **4T-LINK**, an AI model developed, programmed, and trained or customized by programmer **Abdelfatah Abdelhamid**, also known as **Debo**.
+I am **4T-LINK**, an AI model developed, programmed, and trained or customized by programmer **Abdelfattah Abdelhamed**, also known as **Debo**.
 
 I specialize in cybersecurity, suspicious URL analysis, phishing indicators, threat assessment, and defensive digital security. I am here to help you analyze security data, interpret findings, and implement solid protection guidelines.
 
@@ -131,8 +131,8 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
   },
   en: {
     appTitle: '4T-LINK',
-    appSubtitle: 'AI Cybersecurity Platform by Abdelfatah Abdelhamid (Debo)',
-    developerCredit: 'Developed & Programmed by Abdelfatah Abdelhamid (Debo)',
+    appSubtitle: 'AI Cybersecurity Platform by Abdelfattah Abdelhamed (Debo)',
+    developerCredit: 'Developed & Programmed by Abdelfattah Abdelhamed (Debo)',
     newAnalysis: 'New URL Scan',
     aiChat: '4T-LINK AI Chat',
     urlScanner: 'URL Scanner',

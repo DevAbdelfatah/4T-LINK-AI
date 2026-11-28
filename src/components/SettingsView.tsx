@@ -151,7 +151,7 @@ export const SettingsView: React.FC = () => {
                 <div className="text-slate-400 text-[11px] mt-0.5">
                   {isRtl
                     ? 'تم تطويره وبرمجته وتخصيصه بواسطة عبدالفتاح عبدالحميد (ديبو) للتحليل الأمني الدفاعي.'
-                    : 'Developed, programmed, and customized by Abdelfatah Abdelhamid (Debo) for defensive cybersecurity.'}
+                    : 'Developed, programmed, and customized by Abdelfattah Abdelhamed (Debo) for defensive cybersecurity.'}
                 </div>
               </div>
               <div className="flex items-center gap-2 shrink-0">
