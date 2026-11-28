@@ -53,7 +53,7 @@ const INITIAL_MESSAGES: Record<Language, ChatMessage[]> = {
     {
       id: 'welcome_ar',
       role: 'assistant',
-      content: `### مرحبًا بك في **4T-LINK** 🛡️
+      content: `### مرحبًا بك في **4T-LINK**
 أنا **4T-LINK**، نموذج ذكاء اصطناعي تم تطويره وبرمجته وتدريبه أو تخصيصه بواسطة المبرمج **عبدالفتاح عبدالحميد**، المعروف باسم **ديبو (Debo)**. 
 
 أنا مساعدك المتخصص في الأمن السيبراني، وتحليل الروابط المشبوهة، واكتشاف مؤشرات التصيد الاحتيالي، وفهم التهديدات الرقمية. أساعدك على تحليل المعلومات الأمنية وتفسير النتائج وتقديم إرشادات الحماية والدفاع الرقمي.
@@ -72,7 +72,7 @@ const INITIAL_MESSAGES: Record<Language, ChatMessage[]> = {
     {
       id: 'welcome_en',
       role: 'assistant',
-      content: `### Welcome to **4T-LINK** 🛡️
+      content: `### Welcome to **4T-LINK**
 I am **4T-LINK**, an AI model developed, programmed, and trained or customized by programmer **Abdelfattah Abdelhamed**, also known as **Debo**.
 
 I specialize in cybersecurity, suspicious URL analysis, phishing indicators, threat assessment, and defensive digital security. I am here to help you analyze security data, interpret findings, and implement solid protection guidelines.

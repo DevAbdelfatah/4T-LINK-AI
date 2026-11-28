@@ -391,7 +391,7 @@ export const ScannerView: React.FC = () => {
                     <div className="space-y-1 text-xs text-slate-400">
                       {currentAnalysis.passedChecks.map((chk, i) => (
                         <div key={i} className="flex items-start gap-1.5">
-                          <span className="text-[#22C55E] shrink-0">✓</span>
+                          <span className="text-[#22C55E] shrink-0">+</span>
                           <span>
                             <strong className="text-slate-300">{isRtl ? chk.titleAr : chk.title}:</strong> {chk.details}
                           </span>
