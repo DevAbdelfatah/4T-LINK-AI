@@ -70,7 +70,7 @@ export const AboutView: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
             <div className="p-4 rounded-lg bg-[#080B12] border border-slate-800 space-y-1.5">
               <div className="text-[11px] text-slate-400 font-mono">{isRtl ? 'الاسم الكامل:' : 'Full Name:'}</div>
-              <div className="text-sm font-bold text-slate-100">{isRtl ? 'عبدالفتاح عبدالحميد' : 'Abdelfatah Abdelhamid'}</div>
+              <div className="text-sm font-bold text-slate-100">{isRtl ? 'عبدالفتاح عبدالحميد' : 'Abdelfattah Abdelhamed'}</div>
               <div className="text-xs text-[#22C55E] font-semibold">{isRtl ? 'المعروف باسم: ديبو (Debo)' : 'Known as: Debo'}</div>
               <p className="text-slate-400 text-[11px] leading-relaxed pt-1">
                 {isRtl
