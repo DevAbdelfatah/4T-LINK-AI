@@ -202,8 +202,8 @@ ${userQuestion}`;
 
   if (lastError && (String(lastError).includes('503') || String(lastError).includes('high demand'))) {
     return detectedLang === 'ar'
-      ? '⚠️ تشهد خوادم الذكاء الاصطناعي ضغطًا مؤقتًا في هذه اللحظة (High Demand 503). يُرجى النقر على "إعادة المحاولة" بعد لحظات.\n\nفي هذه الأثناء، يمكنك استخدام **فاحص الروابط (URL Scanner)** واستخبارات النطاقات التي تعمل بكامل دقتها عبر محرك الفحص الساكن دون أي تأخير.'
-      : '⚠️ The AI model is temporarily experiencing high demand (503). Please click Retry in a few moments.\n\nIn the meantime, the **URL Scanner** and Domain Intelligence engines are fully operational using real-time heuristic inspection.';
+      ? '[!] تشهد خوادم الذكاء الاصطناعي ضغطًا مؤقتًا في هذه اللحظة (High Demand 503). يُرجى النقر على "إعادة المحاولة" بعد لحظات.\n\nفي هذه الأثناء، يمكنك استخدام **فاحص الروابط (URL Scanner)** واستخبارات النطاقات التي تعمل بكامل دقتها عبر محرك الفحص الساكن دون أي تأخير.'
+      : '[!] The AI model is temporarily experiencing high demand (503). Please click Retry in a few moments.\n\nIn the meantime, the **URL Scanner** and Domain Intelligence engines are fully operational using real-time heuristic inspection.';
   }
 
   throw new Error(lastError?.message || 'Error communicating with 4T-LINK AI Security Engine');

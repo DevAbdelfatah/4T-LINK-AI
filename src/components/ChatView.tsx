@@ -125,8 +125,8 @@ export const ChatView: React.FC = () => {
         id: 'err_' + Date.now(),
         role: 'assistant',
         content: isRtl
-          ? `⚠️ حدث خطأ أثناء الاتصال بالمساعد الذكي 4T-LINK: ${err?.message || 'خطأ غير متوقع'}. يرجى إعادة المحاولة.`
-          : `⚠️ Error contacting 4T-LINK AI Analyst: ${err?.message || 'Unexpected error'}. Please try again.`,
+          ? `[!] حدث خطأ أثناء الاتصال بالمساعد الذكي 4T-LINK: ${err?.message || 'خطأ غير متوقع'}. يرجى إعادة المحاولة.`
+          : `[!] Error contacting 4T-LINK AI Analyst: ${err?.message || 'Unexpected error'}. Please try again.`,
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         isError: true
       };
